@@ -1,0 +1,1 @@
+A fun and interactive Tic Tac Toe game developed using HTML, CSS, and JavaScript. The project features a responsive user interface, winner and draw detection, reset functionality, and smooth gameplay experience for two players.
